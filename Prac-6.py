@@ -1,0 +1,10 @@
+age = int(input("Enter passenger age: "))
+
+if age < 5:
+    print("Ticket Price: Free")
+elif age <= 12:
+    print("Ticket Price: 50")
+elif age <= 60:
+    print("Ticket Price: 100")
+else:
+    print("Ticket Price: 40")
